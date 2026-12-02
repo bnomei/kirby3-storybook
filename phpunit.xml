@@ -15,11 +15,6 @@
         <env name="CACHE_DRIVER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
     </php>
-    <coverage>
-        <report>
-            <clover outputFile="tests/clover.xml"/>
-        </report>
-    </coverage>
     <source>
         <include>
             <directory suffix=".php">classes</directory>

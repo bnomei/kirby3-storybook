@@ -8,6 +8,10 @@ use Bnomei\Storybook;
 use Kirby\Cms\App;
 use Kirby\Filesystem\Dir;
 
+test('the Storybook snippet component renders YAML story data', function () {
+    expect(snippet('demo', return: true))->toContain('Kirby Snippets in Storybook at now');
+});
+
 function resolveStorybookFolderForTest(string $indexRoot, array $options = []): ?string
 {
     $previousApp = App::instance();
